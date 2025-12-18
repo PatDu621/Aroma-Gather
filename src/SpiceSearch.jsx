@@ -162,7 +162,8 @@ export default function SpiceSearch() {
             const smellTag = (item["气味特征标签"] || "").toLowerCase();
             const sceneTag = (item["适用场景标签"] || "").toLowerCase();
             const cultureTag = (item["文化标签"] || "").toLowerCase();
-            return name.includes(lowerQ) || smellTag.includes(lowerQ) || sceneTag.includes(lowerQ) || cultureTag.includes(lowerQ);
+            return name.includes(lowerQ) || smellTag.includes(lowerQ) || 
+sceneTag.includes(lowerQ) || cultureTag.includes(lowerQ);
             })
       );
     } else {

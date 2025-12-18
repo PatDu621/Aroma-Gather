@@ -1,4 +1,4 @@
-# XIANG-PROJECT
+# Aroma Gather
 基于 Vite + React 开发的轻量级香料信息查询工具，支持各类香料的名称、用途、香气特点等核心信息。
 
 ## 核心功能
@@ -25,7 +25,7 @@ npm -v
 ### 克隆项目
 ```bash
 git clone <项目仓库地址>
-cd xiang-project
+cd aroma-gather
 ```
 ### 安装依赖
 
@@ -40,28 +40,4 @@ npm run dev
 
 启动成功后，终端会输出本地访问地址（http://localhost:5173），打开浏览器访问该地址即可使用。
 
-## 目录结构说明
-
-```plantext
-XIANG-PROJECT
-├── public/               
-│   ├── spice.xlsx        # 核心数据源：香料信息Excel文件
-│   └── assets/           # 图片/图标等
-├── src/                 
-│   ├── components/       # 组件
-│   │   ├── SpiceCard.jsx # 香料信息展示卡片组件
-│   │   ├── SearchBar.jsx # 搜索框组件
-│   │   ├── Navbar.jsx    # 顶部导航栏组件
-│   │   └── Footer.jsx    # 页脚组件
-│   ├── styles/           # 样式文件
-│   │   ├── global.css    # 全局样式
-│   │   └── component.css # 组件专属样式
-│   ├── utils/            # 工具函数
-│   │   └── excelParser.js # Excel数据解析
-│   ├── App.jsx          # 页面路由/核心逻辑
-│   └── main.jsx          # 项目入口
-├── .gitignore            
-├── package.json          
-└── vite.config.js       
-```
 
