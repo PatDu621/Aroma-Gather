@@ -1,0 +1,21 @@
+{
+  "name": "中国传统颜色手册",
+  "short_name": "中国色",
+  "description": "全网最全的中国传统颜色数据库，包含600+国风色卡精准色值、命名由来与使用场景。",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#68cdaa",
+  "icons": [
+    {
+      "src": "favicon-32x32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "src": "favicon-16x16.png",
+      "sizes": "16x16",
+      "type": "image/png"
+    }
+  ]
+}

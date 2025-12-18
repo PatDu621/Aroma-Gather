@@ -1,0 +1,112 @@
+.color-card {
+  width: 320px;
+  height: 120px;
+  border-radius: 0;
+  color: white;
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-end;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.10), 0 1.5px 6px rgba(0,0,0,0.10);
+  transition: box-shadow 0.2s, width 0.3s, height 0.3s, transform 0.2s, background 0.5s cubic-bezier(.4,2,.6,1);
+  margin: 0;
+  padding: 18px 18px 10px 10px;
+  direction: rtl;
+  writing-mode: vertical-rl;
+  font-size: 1em;
+  background-clip: padding-box;
+}
+
+.color-card.large,
+.color-card[large] {
+  width: 320px;
+  height: 600px;
+  font-size: 1.7em;
+  flex-direction: column;
+  align-items: flex-end;
+  writing-mode: vertical-rl;
+  border-radius: 0;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.13);
+  transition: background 0.5s cubic-bezier(.4,2,.6,1), box-shadow 0.2s, width 0.3s, height 0.3s;
+}
+
+.color-card.vertical {
+  width: 320px;
+  height: 600px;
+  writing-mode: vertical-rl;
+}
+
+.color-card.hovered {
+  position: relative;
+  overflow: hidden;
+  transform: scale(1.09);
+  box-shadow: 0 12px 36px rgba(0,0,0,0.18), 0 2px 8px rgba(0,0,0,0.13);
+  z-index: 2;
+}
+
+.color-card.hovered::after {
+  content: "";
+  position: absolute;
+  left: -60%;
+  top: 0;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(120deg, rgba(255,255,255,0.0) 0%, rgba(255,255,255,0.45) 60%, rgba(255,255,255,0.0) 100%);
+  animation: card-shine 0.7s cubic-bezier(.4,2,.6,1);
+  pointer-events: none;
+}
+
+@keyframes card-shine {
+  from { left: -60%; }
+  to   { left: 120%; }
+}
+
+.color-name {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.color-value {
+  font-size: 15px;
+  margin: 6px 0;
+}
+
+@media (max-width: 1200px) {
+  .color-card.large,
+  .color-card[large],
+  .color-card.vertical {
+    width: 220px;
+    height: 420px;
+    font-size: 1.2em;
+  }
+}
+@media (max-width: 900px) {
+  .color-card {
+    width: 180px;
+    height: 80px;
+    font-size: 0.95em;
+    padding: 10px 10px 6px 6px;
+  }
+  .color-card.large,
+  .color-card[large],
+  .color-card.vertical {
+    width: 100px;
+    height: 220px;
+    font-size: 1.1em;
+  }
+}
+
+@media (max-width: 600px) {
+  .color-card,
+  .color-card.large,
+  .color-card[large],
+  .color-card.vertical {
+    width: 90vw;
+    max-width: 120px;
+    height: 120px;
+    font-size: 0.95em;
+    padding: 6px 6px 4px 4px;
+  }
+}

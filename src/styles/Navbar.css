@@ -1,0 +1,10 @@
+/* styles/Navbar.css */
+.navbar {
+  background-color: transparent;
+  color: #333;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+

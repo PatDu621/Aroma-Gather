@@ -1,0 +1,14 @@
+.footer {
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 100vw;
+  background: #fff;
+  color: #333;
+  text-align: center;
+  padding: 10px 0;
+  box-shadow: 0 -2px 8px rgba(0,0,0,0.04);
+  border-top: 1px solid #eee;
+  z-index: 999;
+  font-size: 15px;
+}
